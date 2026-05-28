@@ -1,0 +1,627 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/>```html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BVJP - Bharat Viksit Janata Party</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bvjpOrange: '#f97316',
+                        bvjpGreen: '#16a34a',
+                        bvjpBlue: '#1e3a8a',
+                        bvjpGold: '#eab308',
+                        bvjpRed: '#dc2626'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        .logo-hover:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s ease-in-out;
+        }
+        .hover-scale:hover {
+            transform: scale(1.03);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans antialiased text-gray-800">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo and Brand Name -->
+                <div class="flex items-center">
+                    <img src="bvjp-logo.png" alt="BVJP Logo" class="h-16 w-16 mr-3 rounded-full shadow-md border-2 border-bvjpOrange logo-hover" onerror="this.onerror=null; this.src='1000127465.png'; this.onerror=null;">
+                    <div>
+                        <h1 class="text-2xl font-extrabold text-bvjpBlue leading-tight tracking-wide">BVJP</h1>
+                        <p class="text-xs font-bold text-bvjpOrange tracking-wider">Bharat Viksit Janata Party</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-5 lg:space-x-6 items-center">
+                    <a href="#home" class="text-gray-700 hover:text-bvjpOrange font-semibold transition">Mukhya Prishth</a>
+                    <a href="#about" class="text-gray-700 hover:text-bvjpOrange font-semibold transition">Hamare Bare Mein</a>
+                    <a href="#leadership" class="text-gray-700 hover:text-bvjpOrange font-semibold transition">Netritva</a>
+                    <a href="#news" class="text-gray-700 hover:text-bvjpOrange font-semibold transition">Samachar</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-bvjpOrange font-semibold transition">Gallery</a>
+                    
+                    <!-- Join Button -->
+                    <a href="#join" class="bg-bvjpBlue hover:bg-blue-900 text-white px-5 py-2 rounded-full font-bold transition shadow-lg border-b-4 border-blue-950 active:border-b-0 active:mt-1">Sadasya Banein</a>
+                    
+                    <!-- Donate Button -->
+                    <a href="#donate" class="bg-bvjpRed hover:bg-red-700 text-white px-5 py-2 rounded-full font-bold transition shadow-lg border-b-4 border-red-900 active:border-b-0 active:mt-1 flex items-center">
+                        <i class="fas fa-rupee-sign mr-2"></i> Daan Karein
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-bvjpBlue hover:text-bvjpOrange focus:outline-none text-3xl">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-inner">
+            <div class="px-4 pt-2 pb-4 space-y-2">
+                <a href="#home" class="block px-3 py-2 text-gray-800 font-semibold hover:bg-orange-50 hover:text-bvjpOrange rounded-md">Mukhya Prishth</a>
+                <a href="#about" class="block px-3 py-2 text-gray-800 font-semibold hover:bg-orange-50 hover:text-bvjpOrange rounded-md">Hamare Bare Mein</a>
+                <a href="#leadership" class="block px-3 py-2 text-gray-800 font-semibold hover:bg-orange-50 hover:text-bvjpOrange rounded-md">Netritva</a>
+                <a href="#news" class="block px-3 py-2 text-gray-800 font-semibold hover:bg-orange-50 hover:text-bvjpOrange rounded-md">Samachar</a>
+                <a href="#join" class="block px-3 py-2 text-white bg-bvjpBlue font-bold text-center rounded-md shadow-md mb-2">Sadasya Banein</a>
+                <a href="#donate" class="block px-3 py-2 text-white bg-bvjpRed font-bold text-center rounded-md shadow-md">Daan Karein</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gray-100">
+        <div class="w-full">
+            <img src="1000127462.png" alt="BVJP Banner" class="w-full h-auto object-cover max-h-[600px] shadow-sm" onerror="this.onerror=null; this.src='https://placehold.co/1200x500/1e3a8a/ffffff?text=Bharat+Viksit+Janata+Party';">
+        </div>
+        
+        <div class="bg-gradient-to-r from-bvjpOrange via-white to-bvjpGreen py-3 text-center shadow-lg border-b-4 border-gray-200">
+            <h2 class="text-lg md:text-2xl font-black text-bvjpBlue uppercase tracking-widest">
+                Unnati ki or, Sashakt Bharat ke liye
+            </h2>
+        </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section id="news" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-bvjpBlue mb-4">Navintam Samachar</h2>
+                <div class="w-32 h-1.5 bg-bvjpOrange mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600">Party ki gatividhiyon aur aagami karyakramo ki jankari.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- News Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover-scale">
+                    <img src="https://placehold.co/600x400/e2e8f0/475569?text=[attachment_0](attachment)" alt="News 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="text-sm text-bvjpOrange font-bold mb-2">25 May 2026</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">BVJP ki Vishal Jan-Sabha</h3>
+                        <p class="text-gray-600 text-sm mb-4">Naye Bharat ke nirman ke liye hazaron yuva aur kisan is mahasabha mein shamil hue...</p>
+                        <a href="#" class="text-bvjpBlue font-semibold hover:text-bvjpOrange">Pura Padhein <i class="fas fa-arrow-right text-xs ml-1"></i></a>
+                    </div>
+                </div>
+                
+                <!-- News Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover-scale">
+                    <img src="https://placehold.co/600x400/e2e8f0/475569?text=" alt="News 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="text-sm text-bvjpOrange font-bold mb-2">22 May 2026</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Kisan Kalyan Ghoshna Patra</h3>
+                        <p class="text-gray-600 text-sm mb-4">Party adhyaksh Suvam Kumar ne kisano ki aay dugni karne ka blueprint pesh kiya...</p>
+                        <a href="#" class="text-bvjpBlue font-semibold hover:text-bvjpOrange">Pura Padhein <i class="fas fa-arrow-right text-xs ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- News Card 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover-scale">
+                    <img src="https://placehold.co/600x400/e2e8f0/475569?text=[attachment_1](attachment)" alt="News 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="text-sm text-bvjpOrange font-bold mb-2">18 May 2026</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Yuva Samvad Karyakram</h3>
+                        <p class="text-gray-600 text-sm mb-4">Upadhyaksh Sumit Kumar Mehta ne college ke chhatron ke sath rozgar par charcha ki...</p>
+                        <a href="#" class="text-bvjpBlue font-semibold hover:text-bvjpOrange">Pura Padhein <i class="fas fa-arrow-right text-xs ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="py-20 bg-gray-50 border-t border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-bvjpBlue mb-4">Hamara Netritva</h2>
+                <div class="w-32 h-1.5 bg-bvjpOrange mx-auto rounded-full"></div>
+                <p class="mt-6 text-gray-600 max-w-3xl mx-auto text-lg">Jinke kushal margdarshan mein BVJP ek naye aur viksit Bharat ki neev rakh rahi hai.</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-center items-center gap-10 md:gap-16">
+                
+                <!-- Founder & President -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden max-w-sm w-full leader-card border-b-8 border-bvjpOrange transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-80 overflow-hidden relative bg-blue-50 flex justify-center items-center">
+                        <img src="suvam-kumar.png" alt="Suvam Kumar" class="w-full h-full object-cover object-top hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='1000127481.png';">
+                        <div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 text-center relative bg-white z-10 -mt-4 rounded-t-xl">
+                        <h3 class="text-2xl font-extrabold text-gray-900 mb-1">SUVAM KUMAR</h3>
+                        <p class="text-bvjpOrange font-bold text-lg mb-3">Sansthapak evam Rashtriya Adhyaksh</p>
+                        <p class="text-gray-600 text-sm italic">"Ek sashakt aur viksit Bharat ka nirman hi hamare jeevan ka ekmatra lakshya hai."</p>
+                    </div>
+                </div>
+
+                <!-- Vice President -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden max-w-sm w-full leader-card border-b-8 border-bvjpGreen transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-80 overflow-hidden relative bg-green-50 flex justify-center items-center">
+                        <img src="sumit-kumar-mehta.png" alt="Sumit Kumar Mehta" class="w-full h-full object-cover object-center hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='1000127427.png';">
+                        <div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 text-center relative bg-white z-10 -mt-4 rounded-t-xl">
+                        <h3 class="text-2xl font-extrabold text-gray-900 mb-1">SUMIT KUMAR MEHTA</h3>
+                        <p class="text-bvjpGreen font-bold text-lg mb-3">Rashtriya Upadhyaksh</p>
+                        <p class="text-gray-600 text-sm italic">"Yuvaon ki urja aur kisano ki mehnat se hi desh nai unchaiyon ko chhuega."</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-bvjpBlue mb-4">Media Gallery</h2>
+                <div class="w-32 h-1.5 bg-bvjpGreen mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600">BVJP ke karyakartao aur netaon ki jhalak.</p>
+            </div>
+            
+            <!-- Grid for Gallery -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="overflow-hidden rounded-lg shadow-sm hover-scale">
+                    <img src="https://placehold.co/500x500/1e3a8a/ffffff?text=" alt="Gallery 1" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-sm hover-scale">
+                    <img src="https://placehold.co/500x500/16a34a/ffffff?text=" alt="Gallery 2" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-sm hover-scale">
+                    <img src="https://placehold.co/500x500/f97316/ffffff?text=[attachment_1](attachment)" alt="Gallery 3" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-sm hover-scale">
+                    <img src="https://placehold.co/500x500/eab308/ffffff?text=[attachment_3](attachment)" alt="Gallery 4" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Focus Areas -->
+    <section id="vision" class="py-20 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-bvjpBlue mb-4">Vikas Ke 4 Stambh</h2>
+                <div class="w-32 h-1.5 bg-bvjpOrange mx-auto rounded-full"></div>
+                <p class="mt-6 text-gray-600 max-w-3xl mx-auto text-lg">Hamara lakshya Bharat ko har kshetra mein agrani banana hai. BVJP desh ke vikas ke liye in mukhya muddo par kaam karne ke liye pratibaddh hai.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center border-b-8 border-bvjpGreen hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+                    <div class="w-20 h-20 bg-green-100 text-bvjpGreen rounded-full flex items-center justify-center mx-auto mb-6 text-4xl shadow-inner">
+                        <i class="fas fa-tractor"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Kisan Kalyan</h3>
+                    <p class="text-gray-600">Aadhunik kheti, fasal ka uchit mulya aur kisano ko aarthik roop se majboot banana.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center border-b-8 border-bvjpBlue hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+                    <div class="w-20 h-20 bg-blue-100 text-bvjpBlue rounded-full flex items-center justify-center mx-auto mb-6 text-4xl shadow-inner">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Yuva aur Shiksha</h3>
+                    <p class="text-gray-600">Naye rozgar ke avsar, kaushal vikas (Skill Development) aur sabhi ke liye uchcha shiksha.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center border-b-8 border-bvjpOrange hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+                    <div class="w-20 h-20 bg-orange-100 text-bvjpOrange rounded-full flex items-center justify-center mx-auto mb-6 text-4xl shadow-inner">
+                        <i class="fas fa-hospital-user"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Swasthya Suvidhayein</h3>
+                    <p class="text-gray-600">Har gaon aur shahar mein behtar aspatal aur sasti chikitsa suvidhayein uplabdh karana.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center border-b-8 border-bvjpGold hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+                    <div class="w-20 h-20 bg-yellow-100 text-bvjpGold rounded-full flex items-center justify-center mx-auto mb-6 text-4xl shadow-inner">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Aadhunik Infrastructure</h3>
+                    <p class="text-gray-600">Naye highway, swachh urja (Green Energy) aur smart cities ke madhyam se tez vikas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Us Section -->
+    <section id="join" class="py-20 bg-white relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-200">
+                <div class="md:flex">
+                    <!-- Left Side -->
+                    <div class="md:w-2/5 bg-gradient-to-br from-bvjpBlue to-blue-900 text-white p-12 flex flex-col justify-center relative overflow-hidden">
+                        <img src="1000127465.png" class="absolute -right-10 -bottom-10 w-64 h-64 opacity-10" alt="">
+                        
+                        <h2 class="text-4xl font-extrabold mb-6 relative z-10">Sadasya Banein</h2>
+                        <p class="mb-8 text-blue-100 text-lg relative z-10">Aaj hi BVJP parivar ka hissa banein aur naye Bharat ke nirman mein apna bahumulya yogdan dein.</p>
+                        <ul class="space-y-5 relative z-10 text-lg font-medium">
+                            <li class="flex items-center"><i class="fas fa-check-circle text-bvjpOrange mr-4 text-xl"></i> Desh hit mein majboot faisle</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-bvjpOrange mr-4 text-xl"></i> Bhrashtachar mukt prashasan</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-bvjpOrange mr-4 text-xl"></i> Viksit Bharat ka sapna</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Right Side - Form -->
+                    <div class="md:w-3/5 bg-gray-50 p-10 md:p-12">
+                        <form id="joinForm" class="space-y-6">
+                            <div>
+                                <label class="block text-gray-800 font-bold mb-2">Pura Naam <span class="text-red-500">*</span></label>
+                                <input type="text" id="fullName" required placeholder="Apna pura naam likhein" class="w-full px-5 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-bvjpBlue bg-white shadow-sm">
+                            </div>
+                            <div>
+                                <label class="block text-gray-800 font-bold mb-2">Mobile Number <span class="text-red-500">*</span></label>
+                                <input type="tel" id="mobileNum" required placeholder="10 ankon ka mobile number" class="w-full px-5 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-bvjpBlue bg-white shadow-sm">
+                            </div>
+                            <div>
+                                <label class="block text-gray-800 font-bold mb-2">Email ID</label>
+                                <input type="email" id="emailId" placeholder="Udaharan: name@email.com" class="w-full px-5 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-bvjpBlue bg-white shadow-sm">
+                            </div>
+                            <div>
+                                <label class="block text-gray-800 font-bold mb-2">Shahar / Gaon <span class="text-red-500">*</span></label>
+                                <input type="text" id="location" required placeholder="Apne shahar ya gaon ka naam likhein" class="w-full px-5 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-bvjpBlue bg-white shadow-sm">
+                            </div>
+                            <button type="submit" class="w-full bg-bvjpOrange hover:bg-orange-600 text-white font-extrabold py-4 px-4 rounded-xl transition shadow-lg text-lg border-b-4 border-orange-700 active:border-b-0 active:mt-1 mt-2">
+                                Form Jama Karein
+                            </button>
+                        </form>
+                        
+                        <!-- Success Message Box -->
+                        <div id="successMessage" class="hidden mt-6 p-6 bg-green-50 text-green-800 rounded-xl border-2 border-green-200 text-center shadow-inner">
+                            <i class="fas fa-check-circle text-4xl text-green-500 mb-3"></i>
+                            <h4 class="text-xl font-bold mb-1">Dhanyawad!</h4>
+                            <p class="font-medium">Aapka aavedan safaltapurvak prapt hua. Jald hi hamari team aapse sampark karegi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate / Daan Karein Section -->
+    <section id="donate" class="py-20 bg-gradient-to-br from-red-50 via-white to-orange-50 border-t border-gray-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-bvjpBlue mb-4">Daan Karein</h2>
+                <div class="w-32 h-1.5 bg-bvjpRed mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600 text-lg max-w-2xl mx-auto">Aapka ek chhota yogdan ek bada badlav la sakta hai. BVJP ke mission ko sashakt karein.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+                <div class="md:flex">
+                    <!-- Left: Why Donate -->
+                    <div class="md:w-2/5 bg-gradient-to-br from-bvjpRed to-red-800 text-white p-10 flex flex-col justify-center">
+                        <h3 class="text-3xl font-extrabold mb-6">Kyun Daan Karein?</h3>
+                        <ul class="space-y-5 text-lg font-medium">
+                            <li class="flex items-start">
+                                <i class="fas fa-heart text-red-200 mr-4 mt-1 text-xl flex-shrink-0"></i>
+                                <span>Desh ke vikas mein seedha yogdan dein</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-users text-red-200 mr-4 mt-1 text-xl flex-shrink-0"></i>
+                                <span>Lakhon logon ki awaaz ko majbooti dein</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-flag text-red-200 mr-4 mt-1 text-xl flex-shrink-0"></i>
+                                <span>Ek behtar aur sashakt Bharat banane mein madadgaar banein</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-shield-alt text-red-200 mr-4 mt-1 text-xl flex-shrink-0"></i>
+                                <span>100% parivahan, 100% parmarthik uddeshy</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Right: Payment Methods + QR -->
+                    <div class="md:w-3/5 p-8 md:p-12">
+                        <h3 class="text-2xl font-extrabold text-gray-800 mb-6 text-center">Daan Karein — UPI se</h3>
+
+                        <!-- Donation Amount Selection -->
+                        <div class="mb-6">
+                            <label class="block text-gray-700 font-bold mb-3 text-sm uppercase tracking-wide">Daan ki Rashi Chunein / Select Amount</label>
+                            <div class="grid grid-cols-3 gap-2 mb-3" id="amountGrid">
+                                <button type="button" onclick="selectAmount(100, this)" class="amount-btn border-2 border-gray-200 rounded-xl py-2 px-3 text-sm font-bold text-gray-700 hover:border-bvjpOrange hover:bg-orange-50 transition">₹100</button>
+                                <button type="button" onclick="selectAmount(500, this)" class="amount-btn border-2 border-gray-200 rounded-xl py-2 px-3 text-sm font-bold text-gray-700 hover:border-bvjpOrange hover:bg-orange-50 transition">₹500</button>
+                                <button type="button" onclick="selectAmount(1000, this)" class="amount-btn border-2 border-gray-200 rounded-xl py-2 px-3 text-sm font-bold text-gray-700 hover:border-bvjpOrange hover:bg-orange-50 transition">₹1,000</button>
+                                <button type="button" onclick="selectAmount(2000, this)" class="amount-btn border-2 border-gray-200 rounded-xl py-2 px-3 text-sm font-bold text-gray-700 hover:border-bvjpOrange hover:bg-orange-50 transition">₹2,000</button>
+                                <button type="button" onclick="selectAmount(5000, this)" class="amount-btn border-2 border-gray-200 rounded-xl py-2 px-3 text-sm font-bold text-gray-700 hover:border-bvjpOrange hover:bg-orange-50 transition">₹5,000</button>
+                                <button type="button" onclick="selectAmount('custom', this)" class="amount-btn border-2 border-gray-200 rounded-xl py-2 px-3 text-sm font-bold text-gray-700 hover:border-bvjpOrange hover:bg-orange-50 transition">Anya / Other</button>
+                            </div>
+                            <input type="number" id="customAmount" placeholder="Apni rashi likhein (₹)" class="hidden w-full px-4 py-2 border-2 border-orange-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-bvjpOrange text-sm">
+                        </div>
+
+                        <!-- Payment Provider Details Form -->
+                        <div class="bg-orange-50 border border-orange-200 rounded-2xl p-5 mb-6">
+                            <h4 class="text-base font-extrabold text-gray-800 mb-4 flex items-center gap-2">
+                                <i class="fas fa-user-circle text-bvjpOrange"></i>
+                                Payment Provider Details
+                            </h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-gray-700 font-bold mb-1 text-sm">Pura Naam / Full Name <span class="text-red-500">*</span></label>
+                                    <input type="text" id="donorName" required placeholder="Apna pura naam likhein" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-bvjpOrange bg-white shadow-sm text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-gray-700 font-bold mb-1 text-sm">Mobile Number <span class="text-red-500">*</span></label>
+                                    <div class="flex gap-2">
+                                        <span class="flex items-center px-3 bg-gray-100 border border-gray-300 rounded-xl text-gray-600 font-bold text-sm">+91</span>
+                                        <input type="tel" id="donorMobile" maxlength="10" pattern="[6-9][0-9]{9}" required placeholder="10 ankon ka mobile number" class="flex-1 px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-bvjpOrange bg-white shadow-sm text-sm">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-gray-700 font-bold mb-1 text-sm">Payment Provider (UPI App)</label>
+                                    <div class="grid grid-cols-2 gap-2">
+                                        <label class="provider-option flex items-center gap-2 border-2 border-gray-200 rounded-xl px-3 py-2 cursor-pointer hover:border-purple-400 hover:bg-purple-50 transition has-[:checked]:border-purple-500 has-[:checked]:bg-purple-50">
+                                            <input type="radio" name="payProvider" value="PhonePe" class="accent-purple-600">
+                                            <span class="text-sm font-bold text-purple-700">PhonePe</span>
+                                        </label>
+                                        <label class="provider-option flex items-center gap-2 border-2 border-gray-200 rounded-xl px-3 py-2 cursor-pointer hover:border-blue-400 hover:bg-blue-50 transition has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                                            <input type="radio" name="payProvider" value="Google Pay" class="accent-blue-600">
+                                            <span class="text-sm font-bold text-blue-700">Google Pay</span>
+                                        </label>
+                                        <label class="provider-option flex items-center gap-2 border-2 border-gray-200 rounded-xl px-3 py-2 cursor-pointer hover:border-sky-400 hover:bg-sky-50 transition has-[:checked]:border-sky-500 has-[:checked]:bg-sky-50">
+                                            <input type="radio" name="payProvider" value="Paytm" class="accent-sky-600">
+                                            <span class="text-sm font-bold text-sky-700">Paytm</span>
+                                        </label>
+                                        <label class="provider-option flex items-center gap-2 border-2 border-gray-200 rounded-xl px-3 py-2 cursor-pointer hover:border-orange-400 hover:bg-orange-50 transition has-[:checked]:border-orange-500 has-[:checked]:bg-orange-50">
+                                            <input type="radio" name="payProvider" value="Other UPI" class="accent-orange-600">
+                                            <span class="text-sm font-bold text-orange-700">Any UPI App</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <button type="button" id="donateSubmitBtn" onclick="submitDonation()" class="w-full bg-bvjpRed hover:bg-red-700 text-white font-extrabold py-3 px-4 rounded-xl transition shadow-lg text-base border-b-4 border-red-800 active:border-b-0">
+                                    <i class="fas fa-heart mr-2"></i>Daan Karein
+                                </button>
+                            </div>
+                            <!-- Donation Success Message -->
+                            <div id="donationSuccess" class="hidden mt-4 p-4 bg-green-50 text-green-800 rounded-xl border-2 border-green-200 text-center">
+                                <i class="fas fa-check-circle text-3xl text-green-500 mb-2"></i>
+                                <p class="font-bold text-base">Dhanyawad! Ab neeche QR code scan karein.</p>
+                                <p class="text-sm text-green-600 mt-1">Thank you! Please scan the QR code below to complete payment.</p>
+                            </div>
+                        </div>
+
+                        <!-- Divider -->
+                        <div class="flex items-center mb-6">
+                            <div class="flex-grow h-px bg-gray-200"></div>
+                            <span class="mx-4 text-gray-500 font-semibold text-sm">QR Code se Scan Karein</span>
+                            <div class="flex-grow h-px bg-gray-200"></div>
+                        </div>
+
+                        <!-- QR Code + Download -->
+                        <div class="flex flex-col items-center">
+                            <div class="bg-white border-4 border-bvjpOrange rounded-2xl p-3 shadow-xl inline-block mb-3" id="qrCodeBox">
+                                <img id="donateQR" src="phonepe-qr.png" alt="UPI Payment QR Code" class="w-52 h-52 md:w-60 md:h-60 object-contain rounded-lg">
+                            </div>
+
+                            <!-- QR Download Button -->
+                            <a id="qrDownloadBtn" href="phonepe-qr.png" download="BVJP-Donation-QR.png" class="flex items-center gap-2 bg-bvjpOrange hover:bg-orange-600 text-white font-bold px-6 py-2.5 rounded-xl shadow transition mb-4 text-sm">
+                                <i class="fas fa-download"></i>
+                                QR Code Download Karein
+                            </a>
+
+                            <!-- Instruction Text -->
+                            <div class="bg-gradient-to-r from-orange-50 to-red-50 border border-orange-200 rounded-xl px-6 py-4 text-center max-w-sm shadow-sm">
+                                <i class="fas fa-qrcode text-2xl text-bvjpOrange mb-2"></i>
+                                <p class="text-gray-800 font-bold text-base mb-1">Kripya scan karein aur kisi bhi</p>
+                                <p class="text-gray-800 font-bold text-base">UPI app se payment karein</p>
+                                <p class="text-gray-500 text-sm mt-1 italic">Please scan and pay using any UPI app</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Thank You Note -->
+            <div class="text-center mt-10">
+                <p class="text-gray-600 text-base"><i class="fas fa-heart text-bvjpRed mr-2"></i>Aapke daan ke liye dhanyawad. Har rupaya desh ke kaam aata hai.<i class="fas fa-heart text-bvjpRed ml-2"></i></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 border-b border-gray-700 pb-12 mb-8">
+                
+                <!-- Footer Column 1 -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center mb-6">
+                        <img src="1000127465.png" alt="BVJP Logo" class="h-14 w-14 mr-3 rounded-full border border-gray-600 bg-white" onerror="this.onerror=null; this.src='https://placehold.co/100x100?text=Logo';">
+                        <div>
+                            <span class="text-2xl font-black tracking-wide">BVJP</span>
+                            <p class="text-xs text-bvjpOrange font-bold">Bharat Viksit Janata Party</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Unnati ki or, Sashakt Bharat ke liye.<br>
+                        Ek naya kadam, ek naya vishwas.
+                    </p>
+                    <div class="mt-6 flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-bvjpBlue hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-blue-400 hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-pink-600 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-red-600 hover:text-white transition"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2 -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 border-b-2 border-bvjpOrange inline-block pb-2">Quick Links</h3>
+                    <ul class="space-y-3 text-gray-400 font-medium">
+                        <li><a href="#home" class="hover:text-bvjpOrange transition flex items-center"><i class="fas fa-chevron-right text-xs mr-3 text-bvjpOrange"></i> Mukhya Prishth</a></li>
+                        <li><a href="#about" class="hover:text-bvjpOrange transition flex items-center"><i class="fas fa-chevron-right text-xs mr-3 text-bvjpOrange"></i> Hamare Bare Mein</a></li>
+                        <li><a href="#leadership" class="hover:text-bvjpOrange transition flex items-center"><i class="fas fa-chevron-right text-xs mr-3 text-bvjpOrange"></i> Hamara Netritva</a></li>
+                        <li><a href="#join" class="hover:text-bvjpOrange transition flex items-center"><i class="fas fa-chevron-right text-xs mr-3 text-bvjpOrange"></i> Sadasyata Form</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3 -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 border-b-2 border-bvjpOrange inline-block pb-2">Media & Updates</h3>
+                    <ul class="space-y-3 text-gray-400 font-medium">
+                        <li><a href="#news" class="hover:text-bvjpOrange transition flex items-center"><i class="fas fa-chevron-right text-xs mr-3 text-bvjpOrange"></i> Press Release</a></li>
+                        <li><a href="#news" class="hover:text-bvjpOrange transition flex items-center"><i class="fas fa-chevron-right text-xs mr-3 text-bvjpOrange"></i> Navintam Samachar</a></li>
+                        <li><a href="#gallery" class="hover:text-bvjpOrange transition flex items-center"><i class="fas fa-chevron-right text-xs mr-3 text-bvjpOrange"></i> Photo Gallery</a></li>
+                        <li><a href="#" class="hover:text-bvjpOrange transition flex items-center"><i class="fas fa-chevron-right text-xs mr-3 text-bvjpOrange"></i> Video Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 4 -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 border-b-2 border-bvjpOrange inline-block pb-2">Sampark Karein</h3>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-4 text-bvjpOrange text-lg"></i>
+                            <span class="leading-relaxed">BVJP Kendriya Karyalaya,<br>New Delhi, India - 110001</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-4 text-bvjpOrange text-lg"></i>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-4 text-bvjpOrange text-lg"></i>
+                            <span>contact@bvjp.org.in</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6">
+                        <span class="inline-block bg-gray-800 text-bvjpOrange font-bold px-4 py-2 rounded-lg border border-gray-700 shadow-sm">#ViksitBharat</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="text-center text-gray-500 text-sm font-medium">
+                &copy; <span id="currentYear"></span> Bharat Viksit Janata Party (BVJP). Sarvadhikar Surakshit.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript For Interactivity -->
+    <script>
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Join Form submission logic
+        const joinForm = document.getElementById('joinForm');
+        const successMessage = document.getElementById('successMessage');
+
+        joinForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            joinForm.style.display = 'none';
+            successMessage.classList.remove('hidden');
+        });
+
+        // Donation: Amount selection
+        let selectedAmount = null;
+
+        function selectAmount(value, btn) {
+            document.querySelectorAll('.amount-btn').forEach(b => {
+                b.classList.remove('border-bvjpOrange', 'bg-orange-50', 'text-bvjpOrange');
+                b.classList.add('border-gray-200', 'text-gray-700');
+            });
+            btn.classList.add('border-bvjpOrange', 'bg-orange-50', 'text-bvjpOrange');
+            btn.classList.remove('border-gray-200', 'text-gray-700');
+
+            const customInput = document.getElementById('customAmount');
+            if (value === 'custom') {
+                customInput.classList.remove('hidden');
+                customInput.focus();
+                selectedAmount = null;
+            } else {
+                customInput.classList.add('hidden');
+                selectedAmount = value;
+            }
+        }
+
+        // Donation form submission
+        function submitDonation() {
+            const name = document.getElementById('donorName').value.trim();
+            const mobile = document.getElementById('donorMobile').value.trim();
+            const provider = document.querySelector('input[name="payProvider"]:checked');
+            const customAmt = document.getElementById('customAmount').value;
+
+            if (!name) {
+                alert('Kripya apna pura naam likhein. / Please enter your full name.');
+                document.getElementById('donorName').focus();
+                return;
+            }
+            if (!mobile || !/^[6-9][0-9]{9}$/.test(mobile)) {
+                alert('Kripya sahi 10 ankon ka mobile number likhein. / Please enter a valid 10-digit mobile number.');
+                document.getElementById('donorMobile').focus();
+                return;
+            }
+
+            const amt = selectedAmount || customAmt;
+            if (!amt) {
+                alert('Kripya daan ki rashi chunein ya likhein. / Please select or enter donation amount.');
+                return;
+            }
+
+            document.getElementById('donationSuccess').classList.remove('hidden');
+            document.getElementById('donateSubmitBtn').disabled = true;
+            document.getElementById('donateSubmitBtn').classList.add('opacity-60', 'cursor-not-allowed');
+            document.getElementById('qrCodeBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+</html>
+
+
+```
